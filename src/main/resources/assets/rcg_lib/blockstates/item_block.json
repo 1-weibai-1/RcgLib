@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "rcg_lib:block/item_block"
+    }
+  }
+}

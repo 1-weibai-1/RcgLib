@@ -1,0 +1,8 @@
+{
+  "tooltips.rcglib.perfect": "Perfect Temperature",
+  "tooltips.rcglib.eat": "Eat: %s / %s",
+  "tooltips.rcglib.repeat_eat": "Can be consumed multiple times",
+  "category.rcg_lib.main": "RCG Lib",
+  "key.rcg_lib.place_item": "Place item",
+  "block.rcg_lib.item_block": "Item block"
+}

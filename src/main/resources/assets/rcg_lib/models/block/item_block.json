@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:air",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "rcg_lib:block/item_block"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/world/item/Rarity",
+      "name": "RCG_LIB_ADVANCED",
+      "constructor": "(ILjava/lang/String;Ljava/util/function/UnaryOperator;)V",
+      "parameters": {
+        "class": "net/weibai/rcglib/items/ItemRarity",
+        "field": "ADVANCED"
+      }
+    }
+  ]
+}

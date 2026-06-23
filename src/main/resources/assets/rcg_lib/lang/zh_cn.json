@@ -1,0 +1,8 @@
+{
+  "tooltips.rcglib.perfect": "完美火候",
+  "tooltips.rcglib.eat": "吃: %s / %s",
+  "tooltips.rcglib.repeat_eat": "可多次食用",
+  "category.rcg_lib.main": "王城剑兰 库",
+  "key.rcg_lib.place_item": "放置物品",
+  "block.rcg_lib.item_block": "物品方块"
+}
