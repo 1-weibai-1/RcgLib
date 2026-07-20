@@ -1,0 +1,93 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Client",
+      "presentation": {
+        "group": "Mod Development - RcgLib",
+        "order": 0
+      },
+      "projectName": "RcgLib",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@D:\\Data\\RcgLib\\build\\moddev\\clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@D:\\Data\\RcgLib\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003drcg_lib%%D:\\Data\\RcgLib\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Data",
+      "presentation": {
+        "group": "Mod Development - RcgLib",
+        "order": 1
+      },
+      "projectName": "RcgLib",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@D:\\Data\\RcgLib\\build\\moddev\\dataRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@D:\\Data\\RcgLib\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003drcg_lib%%D:\\Data\\RcgLib\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "GameTestServer",
+      "presentation": {
+        "group": "Mod Development - RcgLib",
+        "order": 2
+      },
+      "projectName": "RcgLib",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@D:\\Data\\RcgLib\\build\\moddev\\gameTestServerRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@D:\\Data\\RcgLib\\build\\moddev\\gameTestServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003drcg_lib%%D:\\Data\\RcgLib\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Server",
+      "presentation": {
+        "group": "Mod Development - RcgLib",
+        "order": 3
+      },
+      "projectName": "RcgLib",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@D:\\Data\\RcgLib\\build\\moddev\\serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@D:\\Data\\RcgLib\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003drcg_lib%%D:\\Data\\RcgLib\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}
