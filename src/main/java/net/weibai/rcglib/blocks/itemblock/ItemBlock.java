@@ -126,14 +126,19 @@ public class ItemBlock extends BaseEntityBlock implements SimpleWaterloggedBlock
         ItemBlockEntity blockentity = (ItemBlockEntity)level.getBlockEntity(poa);
         assert player != null;
         if (blockentity != null) {
-            NetWorkUtils.sendToServer(new PacketPlaceItem(poa, player.getMainHandItem().copy()));
+            // 只有客户端需要把主手物品同步给服务端；服务端已直接操作方块实体，不能再 sendToServer（会导致专用服务器崩溃）
+            if (level.isClientSide) {
+                NetWorkUtils.sendToServer(new PacketPlaceItem(poa, player.getMainHandItem().copy()));
+            }
 //            blockentity.applyComponentsFromItemStack(stack);
 //            blockentity.setChanged();
         }
     }
     protected boolean updateCustomBlockEntityTag(BlockPos pos, Level level, @Nullable Player player, ItemStack stack) {
         assert player != null;
-        NetWorkUtils.sendToServer(new PacketPlaceItem(pos, player.getMainHandItem().copy()));
+        if (level.isClientSide) {
+            NetWorkUtils.sendToServer(new PacketPlaceItem(pos, player.getMainHandItem().copy()));
+        }
         return updateCustomBlockEntityTag(level, player, pos, stack);
     }
     public boolean updateCustomBlockEntityTag(Level level, @Nullable Player player, BlockPos pos, ItemStack stack) {
@@ -146,7 +151,9 @@ public class ItemBlock extends BaseEntityBlock implements SimpleWaterloggedBlock
                 ItemBlockEntity blockentity = (ItemBlockEntity)level.getBlockEntity(pos);
                 if (blockentity != null) {
                     if (player != null && (level.isClientSide || !blockentity.onlyOpCanSetNbt() || player.canUseGameMasterBlocks())) {
-                        NetWorkUtils.sendToServer(new PacketPlaceItem(pos, player.getMainHandItem().copy()));
+                        if (level.isClientSide) {
+                            NetWorkUtils.sendToServer(new PacketPlaceItem(pos, player.getMainHandItem().copy()));
+                        }
                         blockentity.setItem(0, player.getMainHandItem().copy());
                         return customdata.loadInto(blockentity, level.registryAccess());
                     }
